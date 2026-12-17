@@ -58,12 +58,7 @@ The domain `getneedo.com` is registered with IONOS and its DNS points to Cloudfl
 
 - **Lowercase brand:** always "needo", never "Needo" or "NEEDO".
 - **Language:** the site is in Italian; keep the tone warm, simple and professional.
-- **Students:** don't describe what students do as "lavoro" (job/work); needo is a marketplace and students choose their visits freely.
 - **No personal phone numbers** anywhere on the site. Contact goes through the forms and team@getneedo.com.
 - **No secrets** in this repository: treat it as public. API keys, credentials and `.env` files never get committed.
 - **Prices and offers** (family prices, student pay, welcome offers) appear in several pages and in the FAQ. When one changes, search all pages so they stay consistent.
 - After adding or removing a page, update `sitemap.xml`.
-
-## Contact
-
-team@getneedo.com
