@@ -1,10 +1,4 @@
-# needo — website
-
-Source of [getneedo.com](https://getneedo.com), the website of **needo**: a Rome-based service that connects families of older adults with university students for occasional visits (company, errands and shopping, help with phones and technology, small tasks around the house).
-
-The site is plain static HTML, CSS and JavaScript. There is no framework, no build step and no dependencies: what is in this folder is exactly what gets served.
-
-> The brand name is always written in lowercase: **needo**.
+# Contributing to the needo website
 
 ## Pages
 
