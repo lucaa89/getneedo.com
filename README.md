@@ -2,7 +2,7 @@
 
 Source of [getneedo.com](https://getneedo.com), the website of **needo**: a Rome-based service that connects families of older adults with university students for occasional visits (company, errands and shopping, help with phones and technology, small tasks around the house).
 
-The site is plain static HTML, CSS and JavaScript.
+The site is plain static HTML, CSS and JavaScript. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to edit and deploy the site.
 
 ## Pages
 
